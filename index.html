@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Car Race Starter</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+        background: #111;
+      }
+      #hud {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        color: white;
+        font-size: 14px;
+        background: rgba(0, 0, 0, 0.4);
+        padding: 8px 10px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hud">Speed: <span id="speed">0</span> km/h</div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
